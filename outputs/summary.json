@@ -1,0 +1,23 @@
+{
+  "download_date": "2026-12-23",
+  "pages": 27,
+  "county_sheets": 17,
+  "town_sheets": 9,
+  "town_sheets_by_town": {
+    "Clearmont": 1,
+    "Dayton": 1,
+    "Ranchester": 1,
+    "Sheridan": 6
+  },
+  "parcel_features": 19193,
+  "pdf_mb": 12.5,
+  "county_uncovered_m2": 0.0,
+  "neighbor_errors": 0,
+  "land_status_acres": {
+    "BLM": 50800,
+    "FED": 5144,
+    "LOCAL": 3969,
+    "STATE": 121579,
+    "USFS": 389431
+  }
+}
